@@ -1,11 +1,8 @@
-# Project dependencies
-.cache
-node_modules
-yarn-error.log
-package-lock.json
-
-# Build directory
-/public
+node_modules/
+.cache/
+public/
+.netlify/
 .DS_Store
-
-.vscode/
+.env
+.env.*
+portfolio-update.bundle
