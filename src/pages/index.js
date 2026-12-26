@@ -1,6 +1,7 @@
 import React from "react";
 import { graphql } from "gatsby";
 import Header from "../components/header";
+import PortfolioIntro from "../components/PortfolioIntro";
 import Hero from "../components/sections/hero";
 import Projects from "../components/sections/projects";
 import Research from "../components/sections/research";
@@ -12,6 +13,7 @@ import "../styles/portfolio.css";
 export default function IndexPage() {
   return (
     <div id="top">
+      <PortfolioIntro />
       <a className="skip" href="#main">
         Skip to content
       </a>

@@ -1,0 +1,63 @@
+/* Home intro adapted from Brittany Chiang's v4 loader. See LICENSE. */
+.portfolio-intro {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portfolio-intro {
+    --intro-easing: cubic-bezier(0.76, 0, 0.24, 1);
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    display: grid;
+    place-items: center;
+    background: #020c1b;
+    color: var(--mint, #64ffda);
+    touch-action: none;
+    animation: intro-reveal 200ms var(--intro-easing) 3300ms both;
+  }
+
+  .portfolio-intro__mark {
+    display: block;
+    width: 100px;
+    height: 100px;
+    animation: intro-shrink 300ms var(--intro-easing) 3000ms both;
+  }
+
+  .portfolio-intro__frame {
+    stroke-dasharray: 1;
+    animation: intro-trace 1500ms var(--intro-easing) 300ms both;
+  }
+
+  .portfolio-intro__letter {
+    animation: intro-letter 700ms var(--intro-easing) 1800ms both;
+  }
+
+  /* A keyboard user or a visitor following a section link can start there. */
+  #top:focus-within > .portfolio-intro,
+  :root:has(:target) .portfolio-intro {
+    /* Keep the timeline running so moving focus cannot restart it. */
+    visibility: hidden !important;
+  }
+}
+
+@keyframes intro-trace {
+  from { opacity: 0; stroke-dashoffset: 1; }
+  1% { opacity: 1; }
+  to { opacity: 1; stroke-dashoffset: 0; }
+}
+
+@keyframes intro-letter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes intro-shrink {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.1); }
+}
+
+@keyframes intro-reveal {
+  from { opacity: 1; visibility: visible; }
+  to { opacity: 0; visibility: hidden; }
+}
