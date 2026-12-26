@@ -2,16 +2,21 @@ import React from "react";
 
 const roles = [
   {
+    organization: "Aquent · Georgia Power",
+    title: "Contract assignment",
+    description: "Aquent hired me for a client assignment at Georgia Power.",
+  },
+  {
     organization: "Georgia Tech Police Department",
     title: "Software Developer",
     description:
       "I worked with department staff to build and troubleshoot internal web applications. I also traced missing or incorrect equipment records and helped users route technical issues to the team that could resolve them.",
   },
   {
-    organization: "AT&T",
-    title: "Software Engineer · Apex Systems contract",
+    organization: "Apex Systems · AT&T",
+    title: "Contract Software Engineer",
     description:
-      "On a six-developer team, I built tools for AT&T’s business solutions group. I updated legacy JavaScript and built reports and interactive charts with Node.js, React, and SQL.",
+      "At Apex Systems, I worked on a six-developer team building tools for AT&T’s business solutions group. I updated legacy JavaScript and built reports and interactive charts with Node.js, React, and SQL.",
   },
   {
     organization: "MARI",
