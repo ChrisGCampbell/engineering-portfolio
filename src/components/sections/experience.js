@@ -98,7 +98,7 @@ export default function Experience() {
         <h3>Additional experience</h3>
         <ul className="additional-roles">
           <li>LubbDubb · Web Developer</li>
-          <li>Temple Mortgage</li>
+          <li>Temple Mortgage · Web Developer</li>
         </ul>
       </div>
     </section>
