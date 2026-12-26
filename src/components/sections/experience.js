@@ -1,5 +1,38 @@
 import React from "react";
 
+const roles = [
+  {
+    organization: "Georgia Tech Police Department",
+    title: "Software Developer",
+    description:
+      "I worked with department staff to build and troubleshoot internal web applications. I also traced missing or incorrect equipment records and helped users route technical issues to the team that could resolve them.",
+  },
+  {
+    organization: "AT&T",
+    title: "Software Engineer · Apex Systems contract",
+    description:
+      "On a six-developer team, I built tools for AT&T’s business solutions group. I updated legacy JavaScript and built reports and interactive charts with Node.js, React, and SQL.",
+  },
+  {
+    organization: "MARI",
+    title: "Software Engineer",
+    description:
+      "I built a database-backed research tool in JavaScript and PHP. I implemented the sign-in and commenting features that researchers used to collaborate, and mentored junior developers and students.",
+  },
+  {
+    organization: "Old Dominion University",
+    title: "Software Engineer",
+    description:
+      "I worked with student designers to rebuild an application the university had inherited from a vendor. I also maintained the Blackboard website and developed new features in PHP and JavaScript.",
+  },
+  {
+    organization: "University of Nevada, Las Vegas",
+    title: "Library Media Specialist Co-op",
+    description:
+      "I maintained the university library’s web code, tested pages across browsers and devices, and upgraded the software on its public computers.",
+  },
+];
+
 export default function Experience() {
   return (
     <section
@@ -9,13 +42,13 @@ export default function Experience() {
     >
       <div className="section-heading">
         <h2 id="experience-title">
-          Engineering background<span>.</span>
+          Experience<span>.</span>
         </h2>
         <i></i>
       </div>
-      <div className="experience-row">
+      <article className="experience-row">
         <div>
-          <p className="eyebrow">Web development</p>
+          <p className="eyebrow">Web Developer · Current</p>
           <h3>Southern Company Gas</h3>
         </div>
         <div>
@@ -51,17 +84,22 @@ export default function Experience() {
             </fieldset>
           </details>
         </div>
-      </div>
+      </article>
+      {roles.map(({ organization, title, description }) => (
+        <article key={organization} className="experience-row">
+          <div>
+            <p className="eyebrow">{title}</p>
+            <h3>{organization}</h3>
+          </div>
+          <p>{description}</p>
+        </article>
+      ))}
       <div className="experience-row">
-        <div>
-          <p className="eyebrow">Software engineering</p>
-          <h3>AT&amp;T</h3>
-        </div>
-        <p>
-          I developed database-driven tools and reporting interfaces for
-          internal teams, using Node.js, React, and SQL to bring data into
-          charts and reports.
-        </p>
+        <h3>Additional experience</h3>
+        <ul className="additional-roles">
+          <li>LubbDubb · Web Developer</li>
+          <li>Temple Mortgage</li>
+        </ul>
       </div>
     </section>
   );

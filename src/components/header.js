@@ -12,6 +12,7 @@ export default function Header() {
         <a href="#work">Projects</a>
         <a href="#research">Research</a>
         <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a className="contact-nav" href="#contact">
           Contact
         </a>

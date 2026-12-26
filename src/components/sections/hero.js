@@ -17,9 +17,9 @@ export default function Hero() {
           Software engineer building AI and data tools.
         </p>
         <p className="intro-copy">
-          I bring 15+ years in software development and graduate work in
-          cognitive science at Georgia Tech. I’m open to remote engineering and
-          consulting work.
+          I bring 15+ years in software development and am finishing my M.S. in
+          Computer Science at Georgia Tech, specializing in Computing Systems.
+          I’m open to remote engineering and consulting work.
         </p>
         <div className="actions">
           <a className="cta" href="#work">

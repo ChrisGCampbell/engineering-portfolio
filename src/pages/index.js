@@ -6,6 +6,7 @@ import Hero from "../components/sections/hero";
 import Projects from "../components/sections/projects";
 import Research from "../components/sections/research";
 import Experience from "../components/sections/experience";
+import Education from "../components/sections/education";
 import Contact from "../components/sections/contact";
 import Footer from "../components/footer";
 import "../styles/portfolio.css";
@@ -23,6 +24,7 @@ export default function IndexPage() {
         <Projects />
         <Research />
         <Experience />
+        <Education />
         <Contact />
       </main>
       <Footer />

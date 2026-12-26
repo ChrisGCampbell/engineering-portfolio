@@ -374,6 +374,7 @@ h3 {
   margin: -0.8rem 0 1.8rem;
 }
 .research-item,
+.credentials > div,
 .experience-row {
   display: grid;
   grid-template-columns: 0.82fr 1.18fr;
@@ -382,6 +383,7 @@ h3 {
   border-top: 1px solid var(--line);
 }
 .research-item:last-child,
+.credentials > div:last-child,
 .experience-row:last-child {
   border-bottom: 1px solid var(--line);
 }
@@ -389,6 +391,32 @@ h3 {
 .experience-row h3 {
   margin-top: 0.5rem;
   max-width: 24rem;
+}
+.additional-roles,
+.credentials,
+.credentials dd {
+  margin: 0;
+}
+.additional-roles {
+  padding: 0;
+  list-style: none;
+  color: var(--slate);
+  line-height: 1.7;
+}
+.credentials dt {
+  font-weight: 600;
+}
+.credentials dd {
+  line-height: 1.6;
+}
+.credentials dd p {
+  margin-top: 0.45rem;
+}
+.study-status {
+  display: inline-block;
+  margin-left: 0.55rem;
+  color: var(--mint);
+  font: 0.8rem/1.5 var(--mono);
 }
 details {
   margin-top: 1rem;
@@ -489,6 +517,7 @@ footer span a {
   .featured,
   .project-pair,
   .research-item,
+  .credentials > div,
   .experience-row {
     grid-template-columns: 1fr;
   }
@@ -498,6 +527,7 @@ footer span a {
     padding: 22px 28px 28px;
   }
   .research-item,
+  .credentials > div,
   .experience-row {
     gap: 1rem;
   }
@@ -580,14 +610,22 @@ footer span a {
   grid-template-columns: 1fr;
   max-width: 235px;
 }
-@media (max-width: 440px) {
+@media (max-width: 520px) {
   .masthead {
     padding: 16px 14px;
     gap: 0.45rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .brand-name {
+    display: inline;
   }
   nav {
     gap: clamp(0.45rem, 2vw, 0.65rem);
     font-size: 0.8rem;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
   }
   .contact-nav {
     border: 0;
