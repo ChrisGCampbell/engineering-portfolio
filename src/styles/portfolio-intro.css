@@ -24,12 +24,12 @@
     animation: intro-shrink 300ms var(--intro-easing) 3000ms both;
   }
 
-  .portfolio-intro__frame {
+  .portfolio-intro__mark .monogram__frame {
     stroke-dasharray: 1;
     animation: intro-trace 1500ms var(--intro-easing) 300ms both;
   }
 
-  .portfolio-intro__letter {
+  .portfolio-intro__mark .monogram__letter {
     animation: intro-letter 700ms var(--intro-easing) 1800ms both;
   }
 

@@ -1,10 +1,11 @@
 import React from "react";
+import Monogram from "./Monogram";
 
 export default function Header() {
   return (
     <header className="masthead">
       <a href="#top" className="brand" aria-label="Christopher Campbell, home">
-        <span className="mark">CC</span>
+        <Monogram className="mark" />
         <span className="brand-name">C. Campbell</span>
       </a>
       <nav aria-label="Main navigation">

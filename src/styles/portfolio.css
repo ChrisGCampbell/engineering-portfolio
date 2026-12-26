@@ -93,25 +93,11 @@ nav,
   letter-spacing: -0.025em;
 }
 .mark {
-  display: grid;
-  place-items: center;
-  background: var(--mint);
-  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
-  height: 37px;
+  display: block;
+  flex: none;
   width: 42px;
+  height: 42px;
   color: var(--mint);
-  font: 600 0.9rem var(--mono);
-  letter-spacing: -0.09em;
-  position: relative;
-  isolation: isolate;
-}
-.mark::before {
-  content: "";
-  position: absolute;
-  inset: 2px;
-  background: var(--navy);
-  clip-path: inherit;
-  z-index: -1;
 }
 nav {
   gap: clamp(1rem, 2.6vw, 2.6rem);
@@ -473,7 +459,7 @@ footer span a {
   }
   .mark {
     width: 34px;
-    height: 31px;
+    height: 34px;
   }
   .wrap {
     width: calc(100% - 42px);
@@ -613,7 +599,7 @@ footer span a {
   }
   .mark {
     width: 30px;
-    height: 28px;
+    height: 30px;
   }
 }
 @media (max-width: 380px) {
