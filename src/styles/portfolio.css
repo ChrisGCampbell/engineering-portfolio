@@ -392,6 +392,11 @@ h3 {
   margin-top: 0.5rem;
   max-width: 24rem;
 }
+.experience-row h3 a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.17em;
+}
 .additional-roles,
 .credentials,
 .credentials dd {

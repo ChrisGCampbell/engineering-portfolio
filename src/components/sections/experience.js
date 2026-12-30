@@ -19,7 +19,8 @@ const roles = [
       "At Apex Systems, I worked on a six-developer team building tools for AT&T’s business solutions group. I updated legacy JavaScript and built reports and interactive charts with Node.js, React, and SQL.",
   },
   {
-    organization: "MARI",
+    organization: "Mitigation and Adaptation Research Institute (MARI)",
+    website: "https://www.mari-odu.org/",
     title: "Software Engineer",
     description:
       "I built a database-backed research tool in JavaScript and PHP. I implemented the sign-in and commenting features that researchers used to collaborate, and mentored junior developers and students.",
@@ -90,11 +91,13 @@ export default function Experience() {
           </details>
         </div>
       </article>
-      {roles.map(({ organization, title, description }) => (
+      {roles.map(({ organization, title, description, website }) => (
         <article key={organization} className="experience-row">
           <div>
             <p className="eyebrow">{title}</p>
-            <h3>{organization}</h3>
+            <h3>
+              {website ? <a href={website}>{organization}</a> : organization}
+            </h3>
           </div>
           <p>{description}</p>
         </article>
