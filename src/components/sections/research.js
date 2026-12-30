@@ -39,23 +39,39 @@ export default function Research() {
       </article>
       <article className="research-item">
         <div>
-          <p className="eyebrow">Literature review</p>
+          <p className="eyebrow">CS 6795 · Cognitive Science · Fall 2026</p>
           <h3>How does an imagined goal become an action?</h3>
         </div>
         <div>
           <p>
-            I synthesized 18 scholarly sources on mental imagery, expectancy,
-            attention, and self-regulation. The strongest pattern I found was
-            that imagining a goal was more useful when paired with a plan for a
-            specific obstacle.
+            Why do job openings suddenly stand out once you decide to change
+            careers? I reviewed 18 scholarly sources on imagery, expectations,
+            attention, and planning. I found that a goal can change what we
+            notice, and that anticipating an obstacle and choosing an if–then
+            response can help us act on it.
           </p>
+          <div className="actions">
+            <a
+              className="text-link"
+              href="https://github.com/ChrisGCampbell/cs6795-cognitive-science/blob/main/paper/cognitive-mechanisms-and-goal-pursuit.pdf"
+            >
+              Read the paper (PDF)
+            </a>
+            <a
+              className="text-link"
+              href="https://github.com/ChrisGCampbell/cs6795-cognitive-science"
+            >
+              View research on GitHub
+            </a>
+          </div>
           <details>
             <summary>Research notes</summary>
             <p>
-              For each source, I tracked what people imagined, which mental
-              process the study proposed, and what the researchers actually
-              measured. That helped me account for studies where positive
-              visualization reduced effort.
+              For each source, I tracked the proposed mechanism and what the
+              researchers actually measured. Some experiments found that
+              imagining only the reward reduced effort. Figure 1 in the paper
+              shows how rehearsal, attention, planning, and feedback fit
+              together in my Representation-to-Action model.
             </p>
           </details>
         </div>
